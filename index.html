@@ -485,7 +485,7 @@ body.list .piez{width:auto}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="alerta" id="alerta" hidden>Este navegador no está guardando lo que escribís (puede ser una ventana privada). Antes de cerrar, tocá «Enviar» o bajate un respaldo.</div>
 
-<script src="guiones.js?v=2026-12-11c"></script>
+<script src="guiones.js?v=2026-12-11d"></script>
 <script>
 const D = window.GUIONES;
 const $ = s => document.querySelector(s);
@@ -690,7 +690,7 @@ function poolGuiones(){
 }
 function cardTanda(G, ahora){
   const ok = !!hecho[G.r];
-  const quien = q => q === 'E' ? 'Pregunta en off' : q === 'B' ? 'Imagen' : q === 'C' ? 'Chat de WhatsApp' : q === 'P' ? 'En pantalla' : q === 'O' ? 'Voz en off' : q === 'T' ? 'El entrenador' : 'A cámara';
+  const quien = q => q === 'E' ? 'Pregunta en off' : q === 'B' ? 'Imagen' : q === 'C' ? 'Chat de WhatsApp' : q === 'P' ? 'En pantalla' : q === 'O' ? 'Voz en off' : q === 'T' ? 'La que pregunta' : 'A cámara';
   const por = ahora && D.jornada.porque ? D.jornada.porque[G.r] : '';
   const vs = [{v: 'A', titulo: G.titulo, mecanica: 'la de la tanda', puntaje: null}].concat(G.versiones || []);
   const rec = ((G.recomendacion || '').match(/grabar\s+([ABCD])/) || [])[1];
