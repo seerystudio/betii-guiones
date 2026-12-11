@@ -276,6 +276,90 @@ T.append(tema('B-06', 'Aprendí a elegirme', 'para que la conozcan', 'A',
     meta='Duración ≈22 s'),
 ]))
 
+# ── Más arranques por tema, con sus palabras (se suman a los de cada versión, sin repetir) ──────────
+MAS = {
+ 'B-01': ['No había lugar para mí. Y tardé años en darme cuenta.', 'Me ocupaba de todos. De mí, nunca.',
+          'Durante años no supe qué me gustaba. Ni qué quería.', 'Le decía a todos que estaba bien. Y vivía en supervivencia.',
+          'Soy docente, soy mamá, y durante mucho tiempo no me estaba eligiendo.', 'Te cuento cómo llegué a esto. No fue por casualidad.',
+          'Si algo de mi historia te resuena, quedate.', 'Hice la formación hace años. Este año sentí que tenía que mostrarme.'],
+ 'B-02': ['¿Qué pasa en una sesión? Te lo cuento en veinte segundos.', 'No te voy a decir qué te pasa. Te voy a preguntar.',
+          'Si te da vergüenza escribirme porque no sabés cómo es, esto es para vos.', 'Una sesión no es lo que te imaginás.',
+          'Lo primero que te pregunto cuando llegás es esto.', 'Nunca hiciste y no te animás a preguntar. Te cuento.'],
+ 'B-03': ['«Tranqui, yo me ocupo.» ¿Y quién se ocupa de vos?', 'Si sos la que se ocupa de todos y de todo, frená un segundo.',
+          'Hacerlo sola no es ser fuerte. A veces es no saber pedir.', '«No me molesta.» Sí te molesta.',
+          '¿Cuándo fue la última vez que alguien hizo algo por vos sin que lo pidas?', 'Dejá de sobrevivir. Empezá por una frase.'],
+ 'B-04': ['Te hago una pregunta y contestala en voz baja.', 'Esto que vas a hacer ahora lo hago en las sesiones.',
+          '¿Qué necesitabas en ese momento? Pensalo antes de seguir.', 'Un minuto. Una pregunta. Y una palabra.',
+          'Lo que aparece no te lo traigo yo. Ya lo traías vos.', 'Animate a escucharte. Te muestro cómo.'],
+ 'B-05': ['El cuerpo frena para protegerse. Y el tuyo te está avisando algo.', 'No es falta de voluntad.',
+          'Mente y cuerpo van juntos. Si uno no quiere, el otro no avanza.', 'Ir al gimnasio todos los días y hablarte mal todos los días.',
+          '«Qué fea estoy.» Eso también lo entrenás.', 'La emoción se libera cuando uno está en movimiento.'],
+ 'B-06': ['Elegirme me costó años. Y a algunos les molestó.', 'Poner un límite también es cuidarte.',
+          'No sabía qué quería. Ahora lo sé, y no pido perdón.', 'Me elijo cada día. Y no es egoísmo.',
+          'Hay mujeres que nunca se preguntaron qué quieren. Yo era una.', 'El día que dije que no, nadie se murió.'],
+}
+for t in T:
+    for X in [t] + t['versiones']:
+        X['hooks'] = X['hooks'] + [h for h in MAS[t['r']] if h not in X['hooks']]
+
+# ── Fila de ideas nuevas: cada una con el reel que la inspiró ──────────────────────────────────────
+IDEAS = {'n': 7, 'titulo': 'Ideas para lo que sigue', 'resumen': 'Si te gusta alguna, tocá «Lo haría» y la guionamos',
+         'labels': ['Cómo es', 'Cómo lo harías vos', 'Qué pide'], 'items': [
+  {'id': 'Dc1v5rRuYyV', 'formato': '«Me da igual»', 'cuenta': '@pame.sanar', 'datos': '202 mil vistas · su normal ronda las 2 mil',
+   'tags': ['selfie', 'una toma', 'frase que decimos'],
+   'mecanica': ['Arranca con una frase que todas decimos sin pensar.', 'La da vuelta: «a veces la decimos tantas veces que termina siendo verdad».', 'Cierra con un experimento chiquito para hoy.'],
+   'ideas': ['«Me da igual.» Durante años no supe qué me gustaba.', 'Hoy elegí una cosa antes de saber qué quieren los demás.'],
+   'pide': 'Nada: celular y casa.'},
+  {'id': 'Dgime9sBpWF', 'formato': '«Mejor otro día»', 'cuenta': '@carladiazdesanacion', 'datos': 'Biodescodificación, cuenta del tamaño de la tuya',
+   'tags': ['frase que decimos', 'miedo'],
+   'mecanica': ['La frase con la que postergamos lo que sí queríamos hacer.', 'Cuenta que no es pereza: es miedo decidiendo por vos.'],
+   'ideas': ['«Mejor otro día.» ¿Cuántas veces lo dijiste teniendo ganas?', 'El miedo no tiene que decidir por vos.'],
+   'pide': 'Nada: celular y casa.'},
+  {'id': 'DgzwFfhhVYF', 'formato': 'Lo que se achicó tu vida', 'cuenta': '@carladiazdesanacion', 'datos': 'Biodescodificación',
+   'tags': ['reflexión', 'cosas cotidianas'],
+   'mecanica': ['No habla de grandes cosas: habla de lo cotidiano que dejaste de hacer.', 'Te das cuenta de cuánto se achicó tu vida cuando pensás en lo que extrañás.'],
+   'ideas': ['¿Qué dejaste de hacer cuando empezaste a ocuparte de todos?', 'Yo dejé de correr por mí. Volví a hacerlo por mí.'],
+   'pide': 'Si querés, imágenes tuyas corriendo o con el mate.'},
+  {'id': 'DgyLUSup_Mi', 'formato': '«La que sos, no la que esperaban»', 'cuenta': '@yanibianchi_', 'datos': '42 mil vistas',
+   'tags': ['frase corta', 'identidad'],
+   'mecanica': ['Una sola frase fuerte, dicha a cámara.', 'Le habla a la mujer que vivió para cumplir lo que esperaban de ella.'],
+   'ideas': ['Ser la hija, la mamá, la docente que esperaban. ¿Y vos?', 'Aprendí a ser la que soy, no la que esperaban.'],
+   'pide': 'Nada: una toma.'},
+  {'id': 'DUjS2KTEpxa', 'formato': 'Volver con el entrenador', 'cuenta': 'Tu colab con @fer.porta.coach', 'datos': '4.391 vistas · tu mejor video',
+   'tags': ['colab', 'cuerpo y emoción'],
+   'mecanica': ['Él pregunta lo que su gente se pregunta; vos contestás desde tu mirada.', 'Le llega a gente que no te conoce: la de él.'],
+   'ideas': ['«¿Por qué empiezo a entrenar y abandono?»', '«¿Qué cambia primero, la cabeza o el cuerpo?»'],
+   'pide': 'Que él quiera grabar otra vez (o otro entrenador, nutricionista o profe de yoga).'},
+  {'id': 'Dd9Fbh0xEQD', 'formato': 'El mate de los martes (serie)', 'cuenta': 'Formato de @pame.sanar', 'datos': '147 mil vistas en la de referencia',
+   'tags': ['serie', 'siempre igual'],
+   'mecanica': ['Mismo lugar, mismo mate, misma hora todas las semanas.', 'Una duda real que te llegó por WhatsApp, sin nombre, contestada en treinta segundos.'],
+   'ideas': ['«Me escribieron esto esta semana:» y la pregunta en pantalla.', 'La gente empieza a esperar el martes.'],
+   'pide': 'Preguntas reales que te lleguen (sin datos de quién las mandó).'},
+ ]}
+
+# ── Hechos: sus videos que ya funcionaron, para tenerlos a mano ────────────────────────────────────
+def hecho(r, tipo, titulo, ej, meta, lineas, cierre='Si algo de esto te resuena, te espero.'):
+    return {'r': r, 'tipo': tipo, 'titulo': titulo, 'meta': meta, 'ej': ej, 'ejde': 'El video publicado', 'nota': '',
+            'lineas': lineas, 'cierre': cierre, 'hooks': [], 'cierres': [], 'hookIdx': 0, 'versiones': [], 'recomendacion': ''}
+H = [
+  hecho('H-01', 'Colab · con @fer.porta.coach', 'Entrenás y hay algo que no cambia', 'DUjS2KTEpxa', 'Publicado el 09-02 · 4.391 vistas · el mejor de la cuenta', [
+    L('0:00', 'T', '¿Por qué alguien que entrena con frecuencia no cambia?'),
+    L('0:06', 'V', 'Desde mi mirada, el inconsciente busca seguridad. Cuando no ve resultados, se bloquea.'),
+    L('0:15', 'V', 'La biología frena para protegerse.'),
+    L('0:30', 'V', 'Tenés que cambiar también ciertos hábitos internos. No hablarte mal.')], 'Sin pedido al final: termina en la charla.'),
+  hecho('H-02', 'Su historia a cámara', 'Fui la mujer que se ocupaba de todos', 'DVRpJ3bkhQd', 'Publicado el 27-02 · 40 me gusta', [
+    L('0:00', 'V', 'Durante muchos años fui la mujer que se ocupaba de todos y de todo.'),
+    L('0:06', 'V', 'Con el tiempo me di cuenta de que vivía en un lugar de supervivencia.'),
+    L('0:18', 'V', 'No había lugar para mí.'),
+    L('0:39', 'V', 'Aprendí a elegirme, a poner límites, a saber qué es lo que quiero.'),
+    L('1:03', 'V', 'Si te resuena, te espero.')], 'Si te resuena, te espero.'),
+  hecho('H-03', 'Presentación · mientras cocina', 'Soy Betiana', 'DWCmEnFjhkY', 'Publicado el 18-03 · 1.542 vistas · fijado', [
+    L('0:00', 'V', 'Hoy mientras estaba cocinando me dieron ganas de hacerles un video para contarles un poco sobre mí.'),
+    L('0:15', 'V', 'Soy biodescodificadora. También hago sesiones de reiki.'),
+    L('0:36', 'V', 'Soy docente de primaria. Me encanta mi profesión. Soy mamá de tres hijas maravillosas.'),
+    L('1:05', 'V', 'Si algo de todo esto te resuena, te espero.')], 'Si algo de todo esto te resuena, te espero.'),
+]
+
 POR_TEMA = {t['r']: t for t in T}
 ORDEN = ['B-01', 'B-02', 'B-03', 'B-04', 'B-05', 'B-06']
 PORQUE = {
@@ -292,6 +376,7 @@ D = {
   'intro': [
     'Seis videos, uno por semana. Cada uno tiene tres formas de grabarlo: A, B y C. Elegí la que te salga más natural.',
     'Las frases salen de lo que vos ya dijiste en tus videos: «la mujer que se ocupaba de todos y de todo», «no había lugar para mí», «aprendí a elegirme», «no vengo a decirte qué es lo que te pasa», «¿qué necesitabas en ese momento?».',
+    'Más abajo, «Hechos»: tus videos que ya funcionaron, con sus números, para tenerlos de modelo. Y al final, ideas para lo que sigue, cada una con su video.',
     'Cada guion tiene a la derecha el video que lo inspiró. Todos siguen el mismo orden: arranque, lo que pasa, por qué pasa, qué hacer y el cierre.',
     'Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.',
     'Lo marcado «A validar» es algo que solo vos sabés. Ninguno promete curar nada ni lleva cifras.',
@@ -304,9 +389,10 @@ D = {
   ],
   'refs': [],
   'tanda': {'titulo': 'Para grabar ahora', 'resumen': 'El orden sugerido, uno por semana, con su referencia al lado',
-            'items': [POR_TEMA[r] for r in ORDEN], 'variaciones': []},
+            'items': [POR_TEMA[r] for r in ORDEN] + H, 'variaciones': []},
   'jornada': {'orden': ORDEN, 'porque': PORQUE},
-  'hechos': [],
+  'hechos': [h['r'] for h in H],
+  'ideas': IDEAS,
 }
 src = ('/* Guiones de diciembre 2026 · Betii Villanueva. Lo genera armar-tablero.py: no editar a mano.\n'
        '   Fuente: vault-obsidian-git/clientes/betii-villanueva/REELS-2026-12.md. */\nwindow.GUIONES = ' + json.dumps(D, ensure_ascii=False, indent=1) + ';\n')

@@ -5,6 +5,7 @@ window.GUIONES = {
  "intro": [
   "Seis videos, uno por semana. Cada uno tiene tres formas de grabarlo: A, B y C. Elegí la que te salga más natural.",
   "Las frases salen de lo que vos ya dijiste en tus videos: «la mujer que se ocupaba de todos y de todo», «no había lugar para mí», «aprendí a elegirme», «no vengo a decirte qué es lo que te pasa», «¿qué necesitabas en ese momento?».",
+  "Más abajo, «Hechos»: tus videos que ya funcionaron, con sus números, para tenerlos de modelo. Y al final, ideas para lo que sigue, cada una con su video.",
   "Cada guion tiene a la derecha el video que lo inspiró. Todos siguen el mismo orden: arranque, lo que pasa, por qué pasa, qué hacer y el cierre.",
   "Todos los textos se pueden cambiar: tocá cualquier frase y escribí encima. Se guarda solo. Abajo de cada guion hay otros arranques y cierres para elegir.",
   "Lo marcado «A validar» es algo que solo vos sabés. Ninguno promete curar nada ni lleva cifras."
@@ -83,7 +84,14 @@ window.GUIONES = {
      "Durante muchos años fui la mujer que se ocupaba de todos y de todo.",
      "No había lugar para mí. Y tardé años en darme cuenta.",
      "Vivía en un lugar de supervivencia y le decía a todos que estaba bien.",
-     "Soy docente, mamá de tres hijas, y durante años no me estaba eligiendo."
+     "Soy docente, mamá de tres hijas, y durante años no me estaba eligiendo.",
+     "Me ocupaba de todos. De mí, nunca.",
+     "Durante años no supe qué me gustaba. Ni qué quería.",
+     "Le decía a todos que estaba bien. Y vivía en supervivencia.",
+     "Soy docente, soy mamá, y durante mucho tiempo no me estaba eligiendo.",
+     "Te cuento cómo llegué a esto. No fue por casualidad.",
+     "Si algo de mi historia te resuena, quedate.",
+     "Hice la formación hace años. Este año sentí que tenía que mostrarme."
     ],
     "cierres": [
      "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -149,7 +157,15 @@ window.GUIONES = {
       "hooks": [
        "Estoy cocinando, como todas las noches, y me dieron ganas de contarte quién soy.",
        "Mientras se hace la cena, te cuento algo de mí.",
-       "Cocino para cinco desde hace años. Para mí, recién ahora."
+       "Cocino para cinco desde hace años. Para mí, recién ahora.",
+       "No había lugar para mí. Y tardé años en darme cuenta.",
+       "Me ocupaba de todos. De mí, nunca.",
+       "Durante años no supe qué me gustaba. Ni qué quería.",
+       "Le decía a todos que estaba bien. Y vivía en supervivencia.",
+       "Soy docente, soy mamá, y durante mucho tiempo no me estaba eligiendo.",
+       "Te cuento cómo llegué a esto. No fue por casualidad.",
+       "Si algo de mi historia te resuena, quedate.",
+       "Hice la formación hace años. Este año sentí que tenía que mostrarme."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -208,7 +224,15 @@ window.GUIONES = {
       "hooks": [
        "Hubo una época en que salía a correr para llegar entera a la noche.",
        "Corría todas las mañanas. No era por la salud.",
-       "El kilómetro en que quise abandonar no fue por las piernas."
+       "El kilómetro en que quise abandonar no fue por las piernas.",
+       "No había lugar para mí. Y tardé años en darme cuenta.",
+       "Me ocupaba de todos. De mí, nunca.",
+       "Durante años no supe qué me gustaba. Ni qué quería.",
+       "Le decía a todos que estaba bien. Y vivía en supervivencia.",
+       "Soy docente, soy mamá, y durante mucho tiempo no me estaba eligiendo.",
+       "Te cuento cómo llegué a esto. No fue por casualidad.",
+       "Si algo de mi historia te resuena, quedate.",
+       "Hice la formación hace años. Este año sentí que tenía que mostrarme."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -269,7 +293,13 @@ window.GUIONES = {
     "hooks": [
      "«Nunca hice, ¿cómo es?» Así son los mensajes que me llegan por WhatsApp.",
      "Lo que más frena no es la plata. Es no saber a qué entrás.",
-     "Si nunca hiciste una sesión, esto es lo que pasa adentro."
+     "Si nunca hiciste una sesión, esto es lo que pasa adentro.",
+     "¿Qué pasa en una sesión? Te lo cuento en veinte segundos.",
+     "No te voy a decir qué te pasa. Te voy a preguntar.",
+     "Si te da vergüenza escribirme porque no sabés cómo es, esto es para vos.",
+     "Una sesión no es lo que te imaginás.",
+     "Lo primero que te pregunto cuando llegás es esto.",
+     "Nunca hiciste y no te animás a preguntar. Te cuento."
     ],
     "cierres": [
      "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -329,7 +359,13 @@ window.GUIONES = {
       "hooks": [
        "Esta es tu silla. Y lo único que tenés que hacer es sentarte.",
        "Esto es todo lo que hay en una sesión: dos sillas.",
-       "No te voy a hacer nada. Vamos a hablar."
+       "No te voy a hacer nada. Vamos a hablar.",
+       "¿Qué pasa en una sesión? Te lo cuento en veinte segundos.",
+       "No te voy a decir qué te pasa. Te voy a preguntar.",
+       "Si te da vergüenza escribirme porque no sabés cómo es, esto es para vos.",
+       "Una sesión no es lo que te imaginás.",
+       "Lo primero que te pregunto cuando llegás es esto.",
+       "Nunca hiciste y no te animás a preguntar. Te cuento."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -393,7 +429,13 @@ window.GUIONES = {
       "cierre": "Si nunca hiciste y te da curiosidad, escribime PAZ.",
       "hooks": [
        "«Hola Betii. Nunca hice. ¿Cómo es?»",
-       "Me llegan muchos mensajes así. Te muestro qué contesto."
+       "Me llegan muchos mensajes así. Te muestro qué contesto.",
+       "¿Qué pasa en una sesión? Te lo cuento en veinte segundos.",
+       "No te voy a decir qué te pasa. Te voy a preguntar.",
+       "Si te da vergüenza escribirme porque no sabés cómo es, esto es para vos.",
+       "Una sesión no es lo que te imaginás.",
+       "Lo primero que te pregunto cuando llegás es esto.",
+       "Nunca hiciste y no te animás a preguntar. Te cuento."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -454,7 +496,13 @@ window.GUIONES = {
     "hooks": [
      "«Dejá, yo lo hago.» ¿Cuántas veces lo dijiste hoy?",
      "«Dejá, yo puedo.» Sí, ya sabemos que podés.",
-     "Si decís «dejá, yo lo hago» más de una vez por día, esto es para vos."
+     "Si decís «dejá, yo lo hago» más de una vez por día, esto es para vos.",
+     "«Tranqui, yo me ocupo.» ¿Y quién se ocupa de vos?",
+     "Si sos la que se ocupa de todos y de todo, frená un segundo.",
+     "Hacerlo sola no es ser fuerte. A veces es no saber pedir.",
+     "«No me molesta.» Sí te molesta.",
+     "¿Cuándo fue la última vez que alguien hizo algo por vos sin que lo pidas?",
+     "Dejá de sobrevivir. Empezá por una frase."
     ],
     "cierres": [
      "Si querés mirar de dónde viene, escribime PAZ.",
@@ -512,7 +560,13 @@ window.GUIONES = {
       "cierre": "Si te reconociste, escribime PAZ.",
       "hooks": [
        "¿Yo? No, está bien. Dejá, yo lo hago.",
-       "Lo que digo / lo que me pasa."
+       "Lo que digo / lo que me pasa.",
+       "«Tranqui, yo me ocupo.» ¿Y quién se ocupa de vos?",
+       "Si sos la que se ocupa de todos y de todo, frená un segundo.",
+       "Hacerlo sola no es ser fuerte. A veces es no saber pedir.",
+       "«No me molesta.» Sí te molesta.",
+       "¿Cuándo fue la última vez que alguien hizo algo por vos sin que lo pidas?",
+       "Dejá de sobrevivir. Empezá por una frase."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -564,7 +618,13 @@ window.GUIONES = {
       "cierre": "Si te resuena, escribime PAZ.",
       "hooks": [
        "¿Hace cuánto que nadie te pregunta qué querés vos?",
-       "«Me da igual.» ¿Seguro?"
+       "«Me da igual.» ¿Seguro?",
+       "«Tranqui, yo me ocupo.» ¿Y quién se ocupa de vos?",
+       "Si sos la que se ocupa de todos y de todo, frená un segundo.",
+       "Hacerlo sola no es ser fuerte. A veces es no saber pedir.",
+       "«No me molesta.» Sí te molesta.",
+       "¿Cuándo fue la última vez que alguien hizo algo por vos sin que lo pidas?",
+       "Dejá de sobrevivir. Empezá por una frase."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -625,7 +685,13 @@ window.GUIONES = {
     "hooks": [
      "Hacé esto conmigo. Te lleva un minuto.",
      "Te hago la pregunta que hago en las sesiones.",
-     "Pensá en algo que te pasa siempre igual."
+     "Pensá en algo que te pasa siempre igual.",
+     "Te hago una pregunta y contestala en voz baja.",
+     "Esto que vas a hacer ahora lo hago en las sesiones.",
+     "¿Qué necesitabas en ese momento? Pensalo antes de seguir.",
+     "Un minuto. Una pregunta. Y una palabra.",
+     "Lo que aparece no te lo traigo yo. Ya lo traías vos.",
+     "Animate a escucharte. Te muestro cómo."
     ],
     "cierres": [
      "Si querés mirarla conmigo, escribime PAZ.",
@@ -677,7 +743,13 @@ window.GUIONES = {
       "cierre": "Dejame la palabra que te salió. Y si querés mirarla conmigo, escribime PAZ.",
       "hooks": [
        "No escribas lo que sentís. Eso no te muestra nada.",
-       "Agarrá una hoja. Esto se hace escribiendo."
+       "Agarrá una hoja. Esto se hace escribiendo.",
+       "Te hago una pregunta y contestala en voz baja.",
+       "Esto que vas a hacer ahora lo hago en las sesiones.",
+       "¿Qué necesitabas en ese momento? Pensalo antes de seguir.",
+       "Un minuto. Una pregunta. Y una palabra.",
+       "Lo que aparece no te lo traigo yo. Ya lo traías vos.",
+       "Animate a escucharte. Te muestro cómo."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -729,7 +801,13 @@ window.GUIONES = {
       "cierre": "Contame la palabra en comentarios. Y si querés seguir, escribime PAZ.",
       "hooks": [
        "Cerrá los ojos un segundo.",
-       "No lo que hiciste. Lo que necesitabas."
+       "No lo que hiciste. Lo que necesitabas.",
+       "Te hago una pregunta y contestala en voz baja.",
+       "Esto que vas a hacer ahora lo hago en las sesiones.",
+       "¿Qué necesitabas en ese momento? Pensalo antes de seguir.",
+       "Un minuto. Una pregunta. Y una palabra.",
+       "Lo que aparece no te lo traigo yo. Ya lo traías vos.",
+       "Animate a escucharte. Te muestro cómo."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -789,7 +867,13 @@ window.GUIONES = {
     "cierre": "Si te pasa, escribime PAZ.",
     "hooks": [
      "Entrenás, entrenás, y hay algo que no cambia.",
-     "¿Por qué sabemos que entrenar nos hace bien y no lo hacemos?"
+     "¿Por qué sabemos que entrenar nos hace bien y no lo hacemos?",
+     "El cuerpo frena para protegerse. Y el tuyo te está avisando algo.",
+     "No es falta de voluntad.",
+     "Mente y cuerpo van juntos. Si uno no quiere, el otro no avanza.",
+     "Ir al gimnasio todos los días y hablarte mal todos los días.",
+     "«Qué fea estoy.» Eso también lo entrenás.",
+     "La emoción se libera cuando uno está en movimiento."
     ],
     "cierres": [
      "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -842,7 +926,13 @@ window.GUIONES = {
       "cierre": "Si te resuena, escribime PAZ.",
       "hooks": [
        "Recién termino de correr y te quiero decir algo.",
-       "Podés ir a entrenar todos los días y que nada cambie."
+       "Podés ir a entrenar todos los días y que nada cambie.",
+       "El cuerpo frena para protegerse. Y el tuyo te está avisando algo.",
+       "No es falta de voluntad.",
+       "Mente y cuerpo van juntos. Si uno no quiere, el otro no avanza.",
+       "Ir al gimnasio todos los días y hablarte mal todos los días.",
+       "«Qué fea estoy.» Eso también lo entrenás.",
+       "La emoción se libera cuando uno está en movimiento."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -900,7 +990,13 @@ window.GUIONES = {
       "cierre": "Si te pasa, escribime PAZ.",
       "hooks": [
        "Lo que decís / lo que te decís por dentro.",
-       "Vamos, hoy sí. (Y por dentro: no voy a poder.)"
+       "Vamos, hoy sí. (Y por dentro: no voy a poder.)",
+       "El cuerpo frena para protegerse. Y el tuyo te está avisando algo.",
+       "No es falta de voluntad.",
+       "Mente y cuerpo van juntos. Si uno no quiere, el otro no avanza.",
+       "Ir al gimnasio todos los días y hablarte mal todos los días.",
+       "«Qué fea estoy.» Eso también lo entrenás.",
+       "La emoción se libera cuando uno está en movimiento."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -961,7 +1057,13 @@ window.GUIONES = {
     "hooks": [
      "Qué incómoda puede resultar una mujer cuando empieza a elegirse.",
      "Elegirte no es egoísmo.",
-     "El día que puse el primer límite, alguien se enojó."
+     "El día que puse el primer límite, alguien se enojó.",
+     "Elegirme me costó años. Y a algunos les molestó.",
+     "Poner un límite también es cuidarte.",
+     "No sabía qué quería. Ahora lo sé, y no pido perdón.",
+     "Me elijo cada día. Y no es egoísmo.",
+     "Hay mujeres que nunca se preguntaron qué quieren. Yo era una.",
+     "El día que dije que no, nadie se murió."
     ],
     "cierres": [
      "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -1014,7 +1116,13 @@ window.GUIONES = {
       "cierre": "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
       "hooks": [
        "El primer límite que puse, alguien se enojó.",
-       "Decir que no me costó años."
+       "Decir que no me costó años.",
+       "Elegirme me costó años. Y a algunos les molestó.",
+       "Poner un límite también es cuidarte.",
+       "No sabía qué quería. Ahora lo sé, y no pido perdón.",
+       "Me elijo cada día. Y no es egoísmo.",
+       "Hay mujeres que nunca se preguntaron qué quieren. Yo era una.",
+       "El día que dije que no, nadie se murió."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -1066,7 +1174,13 @@ window.GUIONES = {
       "cierre": "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
       "hooks": [
        "Hoy cociné lo que yo tenía ganas. Y parece una boludez.",
-       "«¿Qué cocinamos?» «Me da igual.» Durante años."
+       "«¿Qué cocinamos?» «Me da igual.» Durante años.",
+       "Elegirme me costó años. Y a algunos les molestó.",
+       "Poner un límite también es cuidarte.",
+       "No sabía qué quería. Ahora lo sé, y no pido perdón.",
+       "Me elijo cada día. Y no es egoísmo.",
+       "Hay mujeres que nunca se preguntaron qué quieren. Yo era una.",
+       "El día que dije que no, nadie se murió."
       ],
       "cierres": [
        "Si algo de esto te resuena, escribime PAZ y te cuento cómo trabajo.",
@@ -1076,6 +1190,135 @@ window.GUIONES = {
       "hookIdx": 0
      }
     ]
+   },
+   {
+    "r": "H-01",
+    "tipo": "Colab · con @fer.porta.coach",
+    "titulo": "Entrenás y hay algo que no cambia",
+    "meta": "Publicado el 09-02 · 4.391 vistas · el mejor de la cuenta",
+    "ej": "DUjS2KTEpxa",
+    "ejde": "El video publicado",
+    "nota": "",
+    "lineas": [
+     [
+      "0:00",
+      "T",
+      "¿Por qué alguien que entrena con frecuencia no cambia?",
+      ""
+     ],
+     [
+      "0:06",
+      "V",
+      "Desde mi mirada, el inconsciente busca seguridad. Cuando no ve resultados, se bloquea.",
+      ""
+     ],
+     [
+      "0:15",
+      "V",
+      "La biología frena para protegerse.",
+      ""
+     ],
+     [
+      "0:30",
+      "V",
+      "Tenés que cambiar también ciertos hábitos internos. No hablarte mal.",
+      ""
+     ]
+    ],
+    "cierre": "Sin pedido al final: termina en la charla.",
+    "hooks": [],
+    "cierres": [],
+    "hookIdx": 0,
+    "versiones": [],
+    "recomendacion": ""
+   },
+   {
+    "r": "H-02",
+    "tipo": "Su historia a cámara",
+    "titulo": "Fui la mujer que se ocupaba de todos",
+    "meta": "Publicado el 27-02 · 40 me gusta",
+    "ej": "DVRpJ3bkhQd",
+    "ejde": "El video publicado",
+    "nota": "",
+    "lineas": [
+     [
+      "0:00",
+      "V",
+      "Durante muchos años fui la mujer que se ocupaba de todos y de todo.",
+      ""
+     ],
+     [
+      "0:06",
+      "V",
+      "Con el tiempo me di cuenta de que vivía en un lugar de supervivencia.",
+      ""
+     ],
+     [
+      "0:18",
+      "V",
+      "No había lugar para mí.",
+      ""
+     ],
+     [
+      "0:39",
+      "V",
+      "Aprendí a elegirme, a poner límites, a saber qué es lo que quiero.",
+      ""
+     ],
+     [
+      "1:03",
+      "V",
+      "Si te resuena, te espero.",
+      ""
+     ]
+    ],
+    "cierre": "Si te resuena, te espero.",
+    "hooks": [],
+    "cierres": [],
+    "hookIdx": 0,
+    "versiones": [],
+    "recomendacion": ""
+   },
+   {
+    "r": "H-03",
+    "tipo": "Presentación · mientras cocina",
+    "titulo": "Soy Betiana",
+    "meta": "Publicado el 18-03 · 1.542 vistas · fijado",
+    "ej": "DWCmEnFjhkY",
+    "ejde": "El video publicado",
+    "nota": "",
+    "lineas": [
+     [
+      "0:00",
+      "V",
+      "Hoy mientras estaba cocinando me dieron ganas de hacerles un video para contarles un poco sobre mí.",
+      ""
+     ],
+     [
+      "0:15",
+      "V",
+      "Soy biodescodificadora. También hago sesiones de reiki.",
+      ""
+     ],
+     [
+      "0:36",
+      "V",
+      "Soy docente de primaria. Me encanta mi profesión. Soy mamá de tres hijas maravillosas.",
+      ""
+     ],
+     [
+      "1:05",
+      "V",
+      "Si algo de todo esto te resuena, te espero.",
+      ""
+     ]
+    ],
+    "cierre": "Si algo de todo esto te resuena, te espero.",
+    "hooks": [],
+    "cierres": [],
+    "hookIdx": 0,
+    "versiones": [],
+    "recomendacion": ""
    }
   ],
   "variaciones": []
@@ -1098,5 +1341,137 @@ window.GUIONES = {
    "B-06": "Sexta. Cierra el mes con su historia, del otro lado."
   }
  },
- "hechos": []
+ "hechos": [
+  "H-01",
+  "H-02",
+  "H-03"
+ ],
+ "ideas": {
+  "n": 7,
+  "titulo": "Ideas para lo que sigue",
+  "resumen": "Si te gusta alguna, tocá «Lo haría» y la guionamos",
+  "labels": [
+   "Cómo es",
+   "Cómo lo harías vos",
+   "Qué pide"
+  ],
+  "items": [
+   {
+    "id": "Dc1v5rRuYyV",
+    "formato": "«Me da igual»",
+    "cuenta": "@pame.sanar",
+    "datos": "202 mil vistas · su normal ronda las 2 mil",
+    "tags": [
+     "selfie",
+     "una toma",
+     "frase que decimos"
+    ],
+    "mecanica": [
+     "Arranca con una frase que todas decimos sin pensar.",
+     "La da vuelta: «a veces la decimos tantas veces que termina siendo verdad».",
+     "Cierra con un experimento chiquito para hoy."
+    ],
+    "ideas": [
+     "«Me da igual.» Durante años no supe qué me gustaba.",
+     "Hoy elegí una cosa antes de saber qué quieren los demás."
+    ],
+    "pide": "Nada: celular y casa."
+   },
+   {
+    "id": "Dgime9sBpWF",
+    "formato": "«Mejor otro día»",
+    "cuenta": "@carladiazdesanacion",
+    "datos": "Biodescodificación, cuenta del tamaño de la tuya",
+    "tags": [
+     "frase que decimos",
+     "miedo"
+    ],
+    "mecanica": [
+     "La frase con la que postergamos lo que sí queríamos hacer.",
+     "Cuenta que no es pereza: es miedo decidiendo por vos."
+    ],
+    "ideas": [
+     "«Mejor otro día.» ¿Cuántas veces lo dijiste teniendo ganas?",
+     "El miedo no tiene que decidir por vos."
+    ],
+    "pide": "Nada: celular y casa."
+   },
+   {
+    "id": "DgzwFfhhVYF",
+    "formato": "Lo que se achicó tu vida",
+    "cuenta": "@carladiazdesanacion",
+    "datos": "Biodescodificación",
+    "tags": [
+     "reflexión",
+     "cosas cotidianas"
+    ],
+    "mecanica": [
+     "No habla de grandes cosas: habla de lo cotidiano que dejaste de hacer.",
+     "Te das cuenta de cuánto se achicó tu vida cuando pensás en lo que extrañás."
+    ],
+    "ideas": [
+     "¿Qué dejaste de hacer cuando empezaste a ocuparte de todos?",
+     "Yo dejé de correr por mí. Volví a hacerlo por mí."
+    ],
+    "pide": "Si querés, imágenes tuyas corriendo o con el mate."
+   },
+   {
+    "id": "DgyLUSup_Mi",
+    "formato": "«La que sos, no la que esperaban»",
+    "cuenta": "@yanibianchi_",
+    "datos": "42 mil vistas",
+    "tags": [
+     "frase corta",
+     "identidad"
+    ],
+    "mecanica": [
+     "Una sola frase fuerte, dicha a cámara.",
+     "Le habla a la mujer que vivió para cumplir lo que esperaban de ella."
+    ],
+    "ideas": [
+     "Ser la hija, la mamá, la docente que esperaban. ¿Y vos?",
+     "Aprendí a ser la que soy, no la que esperaban."
+    ],
+    "pide": "Nada: una toma."
+   },
+   {
+    "id": "DUjS2KTEpxa",
+    "formato": "Volver con el entrenador",
+    "cuenta": "Tu colab con @fer.porta.coach",
+    "datos": "4.391 vistas · tu mejor video",
+    "tags": [
+     "colab",
+     "cuerpo y emoción"
+    ],
+    "mecanica": [
+     "Él pregunta lo que su gente se pregunta; vos contestás desde tu mirada.",
+     "Le llega a gente que no te conoce: la de él."
+    ],
+    "ideas": [
+     "«¿Por qué empiezo a entrenar y abandono?»",
+     "«¿Qué cambia primero, la cabeza o el cuerpo?»"
+    ],
+    "pide": "Que él quiera grabar otra vez (o otro entrenador, nutricionista o profe de yoga)."
+   },
+   {
+    "id": "Dd9Fbh0xEQD",
+    "formato": "El mate de los martes (serie)",
+    "cuenta": "Formato de @pame.sanar",
+    "datos": "147 mil vistas en la de referencia",
+    "tags": [
+     "serie",
+     "siempre igual"
+    ],
+    "mecanica": [
+     "Mismo lugar, mismo mate, misma hora todas las semanas.",
+     "Una duda real que te llegó por WhatsApp, sin nombre, contestada en treinta segundos."
+    ],
+    "ideas": [
+     "«Me escribieron esto esta semana:» y la pregunta en pantalla.",
+     "La gente empieza a esperar el martes."
+    ],
+    "pide": "Preguntas reales que te lleguen (sin datos de quién las mandó)."
+   }
+  ]
+ }
 };
