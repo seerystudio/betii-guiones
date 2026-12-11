@@ -485,7 +485,7 @@ body.list .piez{width:auto}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="alerta" id="alerta" hidden>Este navegador no está guardando lo que escribís (puede ser una ventana privada). Antes de cerrar, tocá «Enviar» o bajate un respaldo.</div>
 
-<script src="guiones.js?v=2026-12-11d"></script>
+<script src="guiones.js?v=2026-12-11f"></script>
 <script>
 const D = window.GUIONES;
 const $ = s => document.querySelector(s);
@@ -690,7 +690,7 @@ function poolGuiones(){
 }
 function cardTanda(G, ahora){
   const ok = !!hecho[G.r];
-  const quien = q => q === 'E' ? 'Pregunta en off' : q === 'B' ? 'Imagen' : q === 'C' ? 'Chat de WhatsApp' : q === 'P' ? 'En pantalla' : q === 'O' ? 'Voz en off' : q === 'T' ? 'La que pregunta' : 'A cámara';
+  const quien = q => q === 'E' ? 'Pregunta en off' : q === 'B' ? 'Imagen' : q === 'C' ? 'Chat de WhatsApp' : q === 'P' ? 'En pantalla' : q === 'O' ? 'Voz en off' : q === 'T' ? 'La otra persona' : 'A cámara';
   const por = ahora && D.jornada.porque ? D.jornada.porque[G.r] : '';
   const vs = [{v: 'A', titulo: G.titulo, mecanica: 'la de la tanda', puntaje: null}].concat(G.versiones || []);
   const rec = ((G.recomendacion || '').match(/grabar\s+([ABCD])/) || [])[1];
@@ -699,7 +699,7 @@ function cardTanda(G, ahora){
         <ol>${X.lineas.map((l, i) => `<li class="${l[1] === 'E' || l[1] === 'C' || l[1] === 'P' || l[1] === 'J' ? 'e' : 'v'}${l[1] === 'C' ? ' chat' : ''}"><span class="t">${esc(l[0])}</span><div><div class="q">${quien(l[1])}</div>${E(base + '|' + i, l[2], 'tx')}${l[3] ? `<span class="nt">${esc(l[3])}</span>` : ''}</div></li>`).join('')}</ol>
         <div class="cierres"><div><b>Cierre:</b> ${E(base + '|cierre', X.cierre)}</div></div>
         ${conOpc ? opciones(X, base) : ''}`;
-  const tabs = vs.length > 1 ? `<div class="vtabs" role="group" aria-label="Versiones">${vs.map(x => `<button type="button" data-vsel="${esc(G.r)}" data-v="${x.v}" aria-pressed="${x.v === sel}">${x.v}${x.v === 'A' ? ' · ' + esc((G.tipo || '').split(' · ')[0].toLowerCase()) : ' · ' + esc(x.mecanica)}${x.puntaje ? ` <small>${x.puntaje}/10</small>` : ''}</button>`).join('')}</div>
+  const tabs = vs.length > 1 ? `<div class="vtabs" role="group" aria-label="Versiones">${vs.map(x => `<button type="button" data-vsel="${esc(G.r)}" data-v="${x.v}" aria-pressed="${x.v === sel}">${x.v}${x.v === 'A' ? ' · ' + esc((G.tipo || '').split(' · para')[0]) : ' · ' + esc(x.mecanica)}${x.puntaje ? ` <small>${x.puntaje}/10</small>` : ''}</button>`).join('')}</div>
         ${G.recomendacion ? `<p class="recom"><b>Recomendación:</b> ${esc(G.recomendacion)}</p>` : ''}` : '';
   const bloqueA = `<div class="vblk" data-vr="${esc(G.r)}" data-v="A"${sel === 'A' ? '' : ' hidden'}>
       <div class="sec grab"><p class="lab"><b>Guion para grabar</b> · tocá cualquier texto para cambiarlo, se guarda solo</p>${guion(G, G.r, true)}
